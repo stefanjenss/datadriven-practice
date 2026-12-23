@@ -9,7 +9,7 @@ Scored work from [DataDriven](https://datadriven.io/u/stefanjenss), committed he
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
 | [Bargains and Budget-Busters](./practice/sql/bargains-and-budget-busters) | SQL | Hard | 2026-10-29 |
-| [7-Check Rolling Average](./practice/sql/7-check-rolling-average) | SQL | Medium | 2026-10-28 |
+| [Slow to Answer](./practice/sql/slow-to-answer) | SQL | Medium | 2026-10-28 |
 | [Rock Bottom](./practice/sql/rock-bottom) | SQL | Medium | 2026-10-28 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-10-27 |
 
