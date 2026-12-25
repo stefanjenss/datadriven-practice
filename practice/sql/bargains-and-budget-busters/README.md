@@ -1,6 +1,6 @@
 # Bargains and Budget-Busters
 
-*Every region has both. Find them.*
+*Cloud auditors want the pennies too*
 
 [SQL · Hard · on DataDriven](https://datadriven.io/problems/bargains_and_budget_busters)
 
